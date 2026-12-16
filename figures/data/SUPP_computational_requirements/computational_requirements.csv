@@ -1,0 +1,11 @@
+# Supporting Table: computational requirements of the density-based and umbrella-sampling (US) protocols.
+# Values transcribed from the Supporting Information table (tab:comp-requirements); simulation systems of comparable size.
+# Footnote a: US aggregate for 28 analogs is extrapolated from the protocol applied to the seven selected analogs.
+parameter,density_based,umbrella_sampling
+system_size,comparable,comparable
+trajectories_or_windows_per_analog,3,38
+length_per_trajectory_or_window,1 us,250 ns
+aggregate_simulation_time_per_analog,3 us,9.5 us
+trajectory_time_used_for_pmf_analysis,1.8 us,5.7 us
+aggregate_time_for_28_analogs,84 us,266 us (a)
+high_free_energy_regions,limited by equilibrium population,sampled through restrained windows

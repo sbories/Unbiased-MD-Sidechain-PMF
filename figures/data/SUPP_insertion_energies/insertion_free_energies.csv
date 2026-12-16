@@ -1,0 +1,14 @@
+# Supporting Table: insertion free energies dG_ins = -Delta (kJ/mol) of the membrane-referenced analogs.
+# Pooled counts of the nine 200-ns blocks (figures/data/distribution_data/total); Delta = -kT ln(<N>_water/<N>_ref),
+# water window 40-50 A, reference = bilayer minimum within 0-20 A, T = 303.15 K. Errors: distances to the 84th (plus)
+# and 16th (minus) percentiles of a 10 000-resample block bootstrap (seed 2025). n_w: blocks visiting the water window.
+analog,code,dG_ins_kJmol,err_plus,err_minus,n_w
+ALA,sca,-8.7025,0.2071,0.2156,9
+VAL,scv,-17.5354,0.8010,1.1533,7
+LEU,scl,-18.4618,1.0222,1.9856,4
+ILE,sci,-19.4606,1.0173,1.7498,4
+CYS$^0$,scc,-8.3452,0.2436,0.2685,9
+MET,scm,-18.5512,0.9567,1.5594,6
+PHE,scf,-14.9899,0.6774,0.9273,7
+TYR$^0$,scy,-15.3957,0.4844,0.5823,9
+TRP,scw,-17.1320,0.4284,0.5215,9
