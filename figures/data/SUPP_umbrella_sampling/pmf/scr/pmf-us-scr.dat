@@ -1,0 +1,45 @@
+# PMF for analog 'scr'  (averaged over 3 50 ns blocks: block1, block2, block3)
+# columns: |z|(A)   PMF(kcal/mol)   SE(kcal/mol)   n_blocks
+# each folded block independently shifted by its arithmetic-mean PMF over |z| >= 30 A (8 bins sampled by all blocks)
+# mean of block references = 2.54145 +/- 0.14865 kcal/mol (bootstrap; references depend on arbitrary WHAM constants)
+# per-leaflet WHAM backend = binless, output bin width = 1 A
+# PMF = average of independently water-zeroed blocks; each block folds solute 1 (+z) and mirrored solute 2 (-z) leaflets
+# SE = block bootstrap of independently water-zeroed blocks (exact (all 27 resamples)), x sqrt(n/(n-1)) = 1.2247 small-sample correction
+   0.500     13.88973      0.16352    3
+   1.500     11.93649      0.20957    3
+   2.500     10.06170      0.20293    3
+   3.500      8.28567      0.19529    3
+   4.500      6.54053      0.17629    3
+   5.500      4.97323      0.09327    3
+   6.500      3.54677      0.08032    3
+   7.500      2.21404      0.05387    3
+   8.500      1.09646      0.04311    3
+   9.500      0.15562      0.08132    3
+  10.500     -0.69340      0.15180    3
+  11.500     -1.39436      0.18316    3
+  12.500     -1.89548      0.19032    3
+  13.500     -2.23587      0.19908    3
+  14.500     -2.37164      0.21279    3
+  15.500     -2.47309      0.18919    3
+  16.500     -2.42151      0.15007    3
+  17.500     -2.16791      0.14570    3
+  18.500     -1.87846      0.11574    3
+  19.500     -1.51534      0.07925    3
+  20.500     -1.18255      0.04549    3
+  21.500     -0.82299      0.05858    3
+  22.500     -0.61652      0.02937    3
+  23.500     -0.46371      0.07087    3
+  24.500     -0.29827      0.06830    3
+  25.500     -0.16986      0.06136    3
+  26.500     -0.06436      0.04236    3
+  27.500      0.00191      0.02478    3
+  28.500      0.02964      0.03346    3
+  29.500      0.03337      0.02211    3
+  30.500      0.06321      0.02811    3
+  31.500      0.04226      0.02681    3
+  32.500     -0.00442      0.01923    3
+  33.500     -0.00409      0.00318    3
+  34.500      0.01961      0.01997    3
+  35.500      0.00087      0.01588    3
+  36.500     -0.04599      0.00968    3
+  37.500     -0.07144      0.02564    3

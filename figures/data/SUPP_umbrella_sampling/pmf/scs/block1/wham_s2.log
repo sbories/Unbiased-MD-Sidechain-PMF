@@ -1,0 +1,27 @@
+# binless WHAM (MBAR, single state)  T=303.15  output bins=76  range=[-38.0,38.0]  tol=1e-07 (reduced units)
+# 38 windows, total samples = 190000
+# adjacent overlap (0.02 A histogram): min=0.0722 median=0.0850
+# warm start: binned WHAM with 3800 bins
+  iter    500  max|df| = 1.019e-05
+  iter   1000  max|df| = 6.816e-06
+  iter   1500  max|df| = 5.291e-06
+  iter   2000  max|df| = 4.227e-06
+  iter   2500  max|df| = 3.396e-06
+  iter   3000  max|df| = 2.731e-06
+  iter   3500  max|df| = 2.197e-06
+  iter   4000  max|df| = 1.767e-06
+  iter   4500  max|df| = 1.422e-06
+  iter   5000  max|df| = 1.144e-06
+  iter   5500  max|df| = 9.202e-07
+  iter   6000  max|df| = 7.403e-07
+  iter   6500  max|df| = 5.956e-07
+  iter   7000  max|df| = 4.791e-07
+  iter   7500  max|df| = 3.855e-07
+  iter   8000  max|df| = 3.101e-07
+  iter   8500  max|df| = 2.495e-07
+  iter   9000  max|df| = 2.007e-07
+  iter   9500  max|df| = 1.615e-07
+  iter  10000  max|df| = 1.299e-07
+  iter  10500  max|df| = 1.045e-07
+  iter  10602  max|df| = 9.997e-08
+# converged in 10602 iterations
